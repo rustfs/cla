@@ -1,0 +1,14 @@
+{
+  "github_login": "manzhikov",
+  "signer_type": "individual",
+  "signatures": [
+    {
+      "cla_version": "v2",
+      "signed_at": "2026-11-27T15:07:33Z",
+      "document_url": "https://github.com/rustfs/cla/blob/main/cla/v2.md",
+      "source_repo": "rustfs/rustfs",
+      "source_pr_number": 9688,
+      "source_comment_id": 7221657439
+    }
+  ]
+}
