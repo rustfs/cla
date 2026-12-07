@@ -1,0 +1,13 @@
+{
+  "github_login": "BenjaminFuentesBULL",
+  "signer_type": "individual",
+  "signatures": [
+    {
+      "cla_version": "v2",
+      "signed_at": "2026-12-07T08:06:42Z",
+      "document_url": "https://github.com/rustfs/cla/blob/main/cla/v2.md",
+      "source_repo": "rustfs/cla",
+      "note": "Signed via pull request"
+    }
+  ]
+}
