@@ -8,6 +8,14 @@
       "document_url": "https://github.com/rustfs/cla/blob/main/cla/v1.md",
       "source_repo": "rustfs/rustfs",
       "source_pr_number": 2228
+    },
+    {
+      "cla_version": "v2",
+      "signed_at": "2026-12-17T23:40:24Z",
+      "document_url": "https://github.com/rustfs/cla/blob/main/cla/v2.md",
+      "source_repo": "rustfs/rustfs",
+      "source_pr_number": 10612,
+      "source_comment_id": 7824797015
     }
   ]
 }
