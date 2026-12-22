@@ -1,0 +1,14 @@
+{
+  "github_login": "arianao19",
+  "signer_type": "individual",
+  "signatures": [
+    {
+      "cla_version": "v2",
+      "signed_at": "2026-12-22T16:35:32Z",
+      "document_url": "https://github.com/rustfs/cla/blob/main/cla/v2.md",
+      "source_repo": "rustfs/rustfs",
+      "source_pr_number": 10863,
+      "source_comment_id": 7959031949
+    }
+  ]
+}
